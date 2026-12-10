@@ -1,7 +1,7 @@
 # STRATEGY
 
 Dual SMA crossover on BTC-quoted closes: a fast SMA of 6 closes against a slow SMA of 24 closes,
-with a 0.5% hysteresis band around the slow SMA so noise near parity does not churn 0.3% fees.
+with a 1% hysteresis band around the slow SMA so noise near parity does not churn 0.3% fees.
 
 - Buy 20% of total holdings when the fast SMA rises above the slow SMA plus the band and the asset
   is not held.

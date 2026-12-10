@@ -52,7 +52,7 @@ function decide(line: string): object {
   const s = sma(v.closes, SLOW);
   if (f === null || s === null) return HOLD;
   // Crossover with a half-percent hysteresis band so noise near parity does not churn fees.
-  const band = s / 200n; // 0.5% of the slow SMA
+  const band = s / 100n; // 0.5% of the slow SMA
   if (f > s + band && !v.held) {
     v.pending = { side: 'buy', t: t as number };
     return { action: 'buy', pct: BUY_PCT };
